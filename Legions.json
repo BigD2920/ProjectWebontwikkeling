@@ -1,0 +1,110 @@
+[
+  {
+    "id": "LEG-01",
+    "name": "Dark Angels",
+    "color": "Dark Green",
+    "homeworld": "Caliban"
+  },
+  {
+    "id": "LEG-03",
+    "name": "Emperor's Children",
+    "color": "Purple",
+    "homeworld": "Chemos"
+  },
+  {
+    "id": "LEG-04",
+    "name": "Iron Warriors",
+    "color": "Gunmetal",
+    "homeworld": "Olympia"
+  },
+  {
+    "id": "LEG-05",
+    "name": "White Scars",
+    "color": "White",
+    "homeworld": "Chogoris"
+  },
+  {
+    "id": "LEG-06",
+    "name": "Space Wolves",
+    "color": "Grey",
+    "homeworld": "Fenris"
+  },
+  {
+    "id": "LEG-07",
+    "name": "Imperial Fists",
+    "color": "Yellow",
+    "homeworld": "Inwit"
+  },
+  {
+    "id": "LEG-08",
+    "name": "Night Lords",
+    "color": "Midnight Blue",
+    "homeworld": "Nostramo"
+  },
+  {
+    "id": "LEG-09",
+    "name": "Blood Angels",
+    "color": "Red",
+    "homeworld": "Baal"
+  },
+  {
+    "id": "LEG-10",
+    "name": "Iron Hands",
+    "color": "Black",
+    "homeworld": "Medusa"
+  },
+  {
+    "id": "LEG-12",
+    "name": "World Eaters",
+    "color": "Red and Brass",
+    "homeworld": "Nuceria"
+  },
+  {
+    "id": "LEG-13",
+    "name": "Ultramarines",
+    "color": "Blue",
+    "homeworld": "Macragge"
+  },
+  {
+    "id": "LEG-14",
+    "name": "Death Guard",
+    "color": "Drab Green",
+    "homeworld": "Barbarus"
+  },
+  {
+    "id": "LEG-15",
+    "name": "Thousand Sons",
+    "color": "Red and Gold",
+    "homeworld": "Prospero"
+  },
+  {
+    "id": "LEG-16",
+    "name": "Sons of Horus",
+    "color": "Sea Green",
+    "homeworld": "Cthonia"
+  },
+  {
+    "id": "LEG-17",
+    "name": "Word Bearers",
+    "color": "Crimson",
+    "homeworld": "Colchis"
+  },
+  {
+    "id": "LEG-18",
+    "name": "Salamanders",
+    "color": "Green",
+    "homeworld": "Nocturne"
+  },
+  {
+    "id": "LEG-19",
+    "name": "Raven Guard",
+    "color": "Black",
+    "homeworld": "Deliverance"
+  },
+  {
+    "id": "LEG-20",
+    "name": "Alpha Legion",
+    "color": "Indigo",
+    "homeworld": "Unknown"
+  }
+]

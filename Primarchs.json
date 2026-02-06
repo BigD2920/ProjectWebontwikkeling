@@ -1,0 +1,172 @@
+[
+  {
+    "id": "PRI-01",
+    "name": "Lion El'Jonson",
+    "description": "The Primarch of the Dark Angels, also known as The Lion. He is a masterful strategist and the hunter of beasts.",
+    "points_cost": 380,
+    "is_active": true,
+    "date_found": "3000-01-01",
+    "image_url": "https://raw.githubusercontent.com/BigD2920/ProjectWebontwikkeling/main/images/1.jpg",
+    "role": "Leader",
+    "equipment": ["Fealty", "The Emperor's Shield"],
+    "legion": {
+      "id": "LEG-01",
+      "name": "Dark Angels",
+      "color": "Dark Green",
+      "homeworld": "Caliban"
+    }
+  },
+  {
+    "id": "PRI-03",
+    "name": "Fulgrim",
+    "description": "The Phoenician. Once a seeker of perfection, his vanity led him to become a Daemon Prince of Slaanesh.",
+    "points_cost": 420,
+    "is_active": true,
+    "date_found": "3000-03-03",
+    "image_url": "https://raw.githubusercontent.com/BigD2920/ProjectWebontwikkeling/main/images/2.jpg",
+    "role": "Elite",
+    "equipment": ["Blade of the Laer", "Firebrand"],
+    "legion": {
+      "id": "LEG-03",
+      "name": "Emperor's Children",
+      "color": "Purple",
+      "homeworld": "Chemos"
+    }
+  },
+  {
+    "id": "PRI-04",
+    "name": "Perturabo",
+    "description": "The Lord of Iron. A bitter siege master who turned against the Emperor to join Horus.",
+    "points_cost": 350,
+    "is_active": true,
+    "date_found": "3000-04-04",
+    "image_url": "https://raw.githubusercontent.com/BigD2920/ProjectWebontwikkeling/main/images/3.jpg",
+    "role": "Support",
+    "equipment": ["Forgebreaker", "The Logos"],
+    "legion": {
+      "id": "LEG-04",
+      "name": "Iron Warriors",
+      "color": "Gunmetal",
+      "homeworld": "Olympia"
+    }
+  },
+  {
+    "id": "PRI-05",
+    "name": "Jaghatai Khan",
+    "description": "The Great Khan of the White Scars. A master of fast attack and hit-and-run tactics.",
+    "points_cost": 330,
+    "is_active": false,
+    "date_found": "3000-05-05",
+    "image_url": "https://raw.githubusercontent.com/BigD2920/ProjectWebontwikkeling/main/images/4.jpg",
+    "role": "Fast Attack",
+    "equipment": ["White Tiger Dao", "Storm's Voice"],
+    "legion": {
+      "id": "LEG-05",
+      "name": "White Scars",
+      "color": "White",
+      "homeworld": "Chogoris"
+    }
+  },
+  {
+    "id": "PRI-06",
+    "name": "Leman Russ",
+    "description": "The Wolf King. He is the Emperor's executioner, fierce and loyal to the fault.",
+    "points_cost": 340,
+    "is_active": false,
+    "date_found": "3000-06-06",
+    "image_url": "https://raw.githubusercontent.com/BigD2920/ProjectWebontwikkeling/main/images/5.jpg",
+    "role": "Leader",
+    "equipment": ["Mjalnar", "The Axe of Helwinter"],
+    "legion": {
+      "id": "LEG-06",
+      "name": "Space Wolves",
+      "color": "Grey",
+      "homeworld": "Fenris"
+    }
+  },
+  {
+    "id": "PRI-07",
+    "name": "Rogal Dorn",
+    "description": "The Praetorian of Terra. Known for his unyielding defense and stone-faced demeanor.",
+    "points_cost": 360,
+    "is_active": false,
+    "date_found": "3000-07-07",
+    "image_url": "https://raw.githubusercontent.com/BigD2920/ProjectWebontwikkeling/main/images/6.jpg",
+    "role": "Support",
+    "equipment": ["Storm's Teeth", "The Voice of Terra"],
+    "legion": {
+      "id": "LEG-07",
+      "name": "Imperial Fists",
+      "color": "Yellow",
+      "homeworld": "Inwit"
+    }
+  },
+  {
+    "id": "PRI-09",
+    "name": "Sanguinius",
+    "description": "The Great Angel. Beloved by all, he sacrificed himself to save the Emperor from Horus.",
+    "points_cost": 400,
+    "is_active": false,
+    "date_found": "3000-09-09",
+    "image_url": "https://raw.githubusercontent.com/BigD2920/ProjectWebontwikkeling/main/images/7.jpg",
+    "role": "Leader",
+    "equipment": ["The Encarmine", "Blade of Encarmine"],
+    "legion": {
+      "id": "LEG-09",
+      "name": "Blood Angels",
+      "color": "Red",
+      "homeworld": "Baal"
+    }
+  },
+  {
+    "id": "PRI-12",
+    "name": "Angron",
+    "description": "The Red Angel. Driven mad by the Butcher's Nails, he is a daemon prince of pure rage.",
+    "points_cost": 415,
+    "is_active": true,
+    "date_found": "3000-12-12",
+    "image_url": "https://raw.githubusercontent.com/BigD2920/ProjectWebontwikkeling/main/images/8.jpg",
+    "role": "Elite",
+    "equipment": ["Samni'arius", "Spinegrinder"],
+    "legion": {
+      "id": "LEG-12",
+      "name": "World Eaters",
+      "color": "Red and Brass",
+      "homeworld": "Nuceria"
+    }
+  },
+  {
+    "id": "PRI-13",
+    "name": "Roboute Guilliman",
+    "description": "The Avenging Son. As Lord Commander, he attempts to hold the crumbling Imperium together.",
+    "points_cost": 385,
+    "is_active": true,
+    "date_found": "3000-10-13",
+    "image_url": "https://raw.githubusercontent.com/BigD2920/ProjectWebontwikkeling/main/images/9.jpg",
+    "role": "Leader",
+    "equipment": ["Hand of Dominion", "The Emperor's Sword"],
+    "legion": {
+      "id": "LEG-13",
+      "name": "Ultramarines",
+      "color": "Blue",
+      "homeworld": "Macragge"
+    }
+  },
+  {
+    "id": "PRI-14",
+    "name": "Mortarion",
+    "description": "The Death Lord. A gaunt reaper who wields the powers of decay and resilience for Nurgle.",
+    "points_cost": 390,
+    "is_active": true,
+    "date_found": "3000-10-14",
+    "image_url": "https://raw.githubusercontent.com/BigD2920/ProjectWebontwikkeling/main/images/10.jpg",
+    "role": "Elite",
+    "equipment": ["Silence", "The Lantern"],
+    "legion": {
+      "id": "LEG-14",
+      "name": "Death Guard",
+      "color": "Drab Green",
+      "homeworld": "Barbarus"
+    }
+  }
+]
